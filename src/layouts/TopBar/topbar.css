@@ -1,0 +1,11 @@
+.topbar{
+    background-color: beige;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    justify-items: self-start;
+    gap: 40px;
+    border-radius: 100px;
+    padding: 10px;
+}
